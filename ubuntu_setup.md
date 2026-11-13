@@ -36,5 +36,8 @@ gnome-tweaks
 keyboard>>Additional Layout Options>>
 Caps Lock behavior>>Swap Esc and Caps Lock
 
-
+##### Open pdf viewer from terminal
+```bash
+evince file.pdf
+```
 

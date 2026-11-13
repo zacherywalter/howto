@@ -1,7 +1,7 @@
 # vim.md
 ##### by Zachery Walter
-- great website for practicing vim navication (here)[https://www.vim-hero.com/]
-- extensive cheat sheet (here)[https://vim.rtorr.com/]
+- great website for practicing vim navication [here](https://www.vim-hero.com/)
+- extensive cheat sheet [here](https://vim.rtorr.com/)
 
 ### save vim
 :w save
@@ -68,3 +68,4 @@ For example copy a line to the `a` register with `"ayy`.
 [source](https://stackoverflow.com/questions/3961859/how-to-copy-to-clipboard-in-vim)
 Make sure vim-gtk3 is installed.
 The system clipboard is the `+` register.
+

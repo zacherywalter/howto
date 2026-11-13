@@ -63,7 +63,8 @@ crontab -e
 ```
 ```bash
 sleep 15 && sudo click --dpdk -- /home/ubuntu/click/Demonstrator.click
-*/30 * * * * /usr/bin/rclone bisync ~/google-drive gdrive: --backup-dir1 ~/google-trash --log-file ~/.rclone-bisync.log --log-level DEBUG
+
+*/30 * * * * /usr/bin/rclone bisync gdrive:sync ~/google-drive --backup-dir1 gdrive:trash --backup-dir2 ~/google-trash --log-file ~/.rclone-bisync.log --log-level INFO --resync
 ```
 
 ##### keep ubuntu from sleeping
