@@ -60,11 +60,12 @@ config crontab file with:
 ```bash
 crontab -e
 */30 * * * * # repeat job every 30 mins
+@reboot # run command at boot/reboot
 ```
 ```bash
 sleep 15 && sudo click --dpdk -- /home/ubuntu/click/Demonstrator.click
 
-*/30 * * * * /usr/bin/rclone bisync gdrive:sync ~/google-drive --backup-dir1 gdrive:trash --backup-dir2 ~/google-trash --log-file ~/.rclone-bisync.log --log-level INFO --resync
+*/30 * * * * /usr/bin/rclone bisync gdrive:sync ~/google-drive --backup-dir1 gdrive:trash --backup-dir2 ~/google-trash --log-file ~/.rclone-bisync.log --log-level INFO
 ```
 
 ##### keep ubuntu from sleeping
