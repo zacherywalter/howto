@@ -1,10 +1,35 @@
+# macbookpro setup
+this guy has the best [guide](https://www.chris-wells.net/articles/2022/02/15/ubuntu-macbook-pro-mid-2019/)
+
+## bootstick
+link: latest release of mbp-ubuntu
+
+## wifi
+link: setting up
+get firmware.sh file and run
+option 3 get firmware from recovery image
+
+## swap command option and ctrl fn
+```bash
+sudo vim /etc/modprobe.d/hid_apple.conf
+options hid_apple swap_opt_cmd=1 swap_fn_leftctrl=1 fnmode=2
+```
+
+## stop auto brightness
+```bash
+gsettings set org.gnome.settings-daemon.plugins.power ambient-enabled false
+```
+
+
+
+
 # Ubuntu Desktop
 [installchromehere](https://www.google.com/chrome/?platform=linux)
 ```bash
 sudo dpkg -i google-chrome-stable_current_amd64
 ```
 
-#y.#### set power options
+##### set power options
 
 ##### set background
 
@@ -26,6 +51,11 @@ sudo ufw enable
 limit authentication attempts: edit /etc/ssh/sshd_config
 uncomment MaxAuthTries 6
 PasswordAuthentication no
+
+## new-qwertz
+```bash
+gsettings set org.gnome.desktop.input-sources show-all-sources true
+```
 
 ##### Swap CAPS and ESC
 [swap caps and esc](https://medium.com/@ahmaddynugroho/swap-caps-lock-and-escape-in-ubuntu-19-10-and-use-esc-easily-in-vim-vs-code-1d3d68f18764)
