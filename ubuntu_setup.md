@@ -15,6 +15,14 @@ sudo vim /etc/modprobe.d/hid_apple.conf
 options hid_apple swap_opt_cmd=1 swap_fn_leftctrl=1 fnmode=2
 ```
 
+## stop auto brightness
+```bash
+gsettings set org.gnome.settings-daemon.plugins.power ambient-enabled false
+```
+
+
+
+
 # Ubuntu Desktop
 [installchromehere](https://www.google.com/chrome/?platform=linux)
 ```bash
