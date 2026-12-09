@@ -12,7 +12,8 @@ option 3 get firmware from recovery image
 ## swap command option and ctrl fn
 ```bash
 sudo vim /etc/modprobe.d/hid_apple.conf
-options hid_apple swap_opt_cmd=1 swap_fn_leftctrl=1 fnmode=2
+options hid_apple swap_opt_cmd=1 swap_fn_leftctrl=1
+options hid_appletb_kbd mode=1
 ```
 
 ## stop auto brightness
