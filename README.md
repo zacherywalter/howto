@@ -14,6 +14,7 @@ Goto File with curser (jk) then press gf to goto file. Ctrl+o to retrun.
 - [neovim_setup.md]
 - [network.md]
 - [python.md]
+- [server.md]
 - [ssh_config]
 - [ssh.md]
 - [storage.md]

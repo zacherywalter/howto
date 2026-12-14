@@ -68,6 +68,8 @@ sudo chmod +x /usr/local/lib/docker/cli-plugins/docker-compose
 
 - homeassistant
 
+- jellyfin [jellyfin docker-compose](https://jellyfin.org/docs/general/installation/container/)
+
 # Archive Box
 
 [Docker · ArchiveBox/ArchiveBox Wiki · GitHub](https://github.com/ArchiveBox/ArchiveBox/wiki/Docker)

@@ -11,10 +11,10 @@ sudo nmcli dev wifi	# show available wifi networks
 ip link			# list interfaces 
 
 #disconnect
-sudo nmcli d disconnect iface <WifiInterface>
+sudo nmcli device disconnect iface <WifiInterface>
 
 #connect
-sudo nmcli d wifi connect <WiFiSSID> password <WiFiPassword> iface <WifiInterface>
+sudo nmcli device wifi connect <WiFiSSID> password <WiFiPassword> iface <WifiInterface>
 '''
 
 ##### nmap
