@@ -1,4 +1,4 @@
-# networking commands
+
 
 iwconfig command shows wireless network interfaces
 sudo iwlist scan COMMAND shows possible wireless networks?
@@ -16,6 +16,13 @@ sudo nmcli device disconnect iface <WifiInterface>
 #connect
 sudo nmcli device wifi connect <WiFiSSID> password <WiFiPassword> iface <WifiInterface>
 '''
+
+##### DNS
+```bash
+# /etc/systemd/resolve.conf
+DNS=8.8.8.8  # can be added
+sudo systemctl restart systemd-resolved.service  #restarts dns resolver
+```
 
 ##### nmap
 '''bash

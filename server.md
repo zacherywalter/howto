@@ -69,6 +69,7 @@ sudo chmod +x /usr/local/lib/docker/cli-plugins/docker-compose
 - homeassistant
 
 - jellyfin [jellyfin docker-compose](https://jellyfin.org/docs/general/installation/container/)
+    upload movies according to the [style guide](https://jellyfin.org/docs/general/server/media/movies/)
 
 # Archive Box
 
